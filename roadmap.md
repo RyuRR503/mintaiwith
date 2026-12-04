@@ -1,3 +1,7 @@
+## QSEAL independent page integration
+- [x] Mount the delivered QSEAL prototype at /qseal without changing ANTAGENT navigation or deployment.
+- [x] Verify local identity, signing and mobile rendering; 13 tests pass and browser signing confirms local verification. No deployment or real funds.
+
 ## Completed: QSEAL independent post-quantum vault
 - [x] Build an independent QSEAL web app with bilingual create, restore, asset, transfer and security screens.
 - [x] Implement SLH-DSA vault contracts and browser signing with public test vectors.

@@ -527,3 +527,225 @@ a:hover .gx-logo-mark, button:hover .gx-logo-mark { transform: rotate(45deg); }
   .gx-opening { display: none; } .gx-grain, .gx-streak { animation: none; } .gx-streak { display: none; }
   .gx-intro .gx-title-row, .gx-intro .gx-exhibit { transform: none; opacity: 1; filter: none; }
 }
+
+/* QSEAL independent product: scoped tokens and styles. */
+.qseal-app{
+  --ink: #0b0f0e;
+  --ink-soft: #111715;
+  --panel: #151c19;
+  --panel-raised: #1b231f;
+  --paper: #eef1e8;
+  --paper-dim: #a6b0a8;
+  --signal: #c6f36b;
+  --signal-dark: #91b842;
+  --line: #2a332e;
+  --line-light: #d9ded5;
+  --error: #ff9b85;
+  --font-sans: 'Manrope Variable', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  color: var(--paper);
+  background: var(--ink);
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+.qseal-app *{ box-sizing: border-box; }
+.qseal-app{ scroll-behavior: smooth; scroll-padding-top: 92px; }
+.qseal-app{ margin: 0; min-width: 320px; background: var(--ink); }
+.qseal-app button, .qseal-app input, .qseal-app textarea, .qseal-app select{ font: inherit; }
+.qseal-app button, .qseal-app a{ -webkit-tap-highlight-color: transparent; }
+.qseal-app button{ cursor: pointer; }
+.qseal-app a{ color: inherit; text-decoration: none; }
+.qseal-app button:focus-visible, .qseal-app a:focus-visible, .qseal-app input:focus-visible, .qseal-app textarea:focus-visible, .qseal-app select:focus-visible{ outline: 2px solid var(--signal); outline-offset: 3px; }
+.qseal-app ::selection{ color: var(--ink); background: var(--signal); }
+.qseal-app .site-shell{ min-height: 100vh; overflow: hidden; }
+.qseal-app .site-header{ height: 88px; padding: 0 clamp(24px, 4.5vw, 72px); display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); position: relative; z-index: 10; background: color-mix(in srgb, var(--ink) 92%, transparent); }
+.qseal-app .brand{ display: inline-flex; align-items: center; gap: 12px; color: var(--signal); }
+.qseal-app .brand > span{ color: var(--paper); font-size: 25px; font-weight: 750; letter-spacing: 0; }
+.qseal-app .brand > small{ color: var(--paper-dim); font: 10px var(--font-mono); letter-spacing: 0; padding-left: 12px; border-left: 1px solid var(--line); }
+.qseal-app .site-header nav{ display: flex; gap: 36px; color: var(--paper-dim); font-size: 13px; font-weight: 600; }
+.qseal-app .site-header nav a{ transition: color .2s ease; }
+.qseal-app .site-header nav a:hover{ color: var(--signal); }
+.qseal-app .header-actions{ display: flex; align-items: center; gap: 22px; }
+.qseal-app .testnet-dot{ color: var(--paper-dim); font: 10px var(--font-mono); letter-spacing: 0; display: flex; align-items: center; gap: 8px; }
+.qseal-app .testnet-dot::before{ content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--signal); box-shadow: 0 0 12px color-mix(in srgb, var(--signal) 60%, transparent); }
+.qseal-app .icon-button{ border: 0; background: transparent; color: var(--paper-dim); display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 8px; font-size: 12px; }
+.qseal-app .icon-button:hover{ color: var(--signal); }
+.qseal-app .hero{ min-height: calc(100vh - 88px); padding: clamp(70px, 10vh, 120px) clamp(24px, 7vw, 110px) 74px; display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(380px, .98fr); gap: clamp(50px, 7vw, 120px); align-items: center; position: relative; }
+.qseal-app .hero::before{ content: ''; position: absolute; width: 45vw; height: 45vw; right: -12vw; top: -18vw; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--signal) 7%, transparent), transparent 65%); pointer-events: none; }
+.qseal-app .eyebrow{ display: flex; align-items: center; gap: 11px; color: var(--signal); font: 11px var(--font-mono); letter-spacing: 0; text-transform: uppercase; margin: 0 0 30px; }
+.qseal-app .eyebrow > span{ display: block; width: 24px; height: 1px; background: currentColor; }
+.qseal-app .hero h1{ font-size: 76px; line-height: .98; letter-spacing: 0; font-weight: 520; margin: 0; }
+.qseal-app .hero h1 span, .qseal-app .hero h1 em{ display: block; }
+.qseal-app .hero h1 em{ color: var(--signal); font-style: normal; }
+.qseal-app .hero-body{ max-width: 590px; color: var(--paper-dim); font-size: 16px; line-height: 1.85; margin: 34px 0 0; }
+.qseal-app .hero-buttons{ display: flex; align-items: center; gap: 30px; margin-top: 40px; }
+.qseal-app .primary-button, .qseal-app .secondary-button{ border: 0; min-height: 48px; padding: 0 22px; display: inline-flex; align-items: center; justify-content: center; gap: 12px; font-size: 13px; font-weight: 750; transition: transform .2s ease, background .2s ease, opacity .2s ease; }
+.qseal-app .primary-button{ color: var(--ink); background: var(--signal); }
+.qseal-app .primary-button:hover{ background: var(--paper); transform: translateY(-2px); }
+.qseal-app .primary-button:disabled{ opacity: .35; cursor: not-allowed; transform: none; }
+.qseal-app .secondary-button{ color: var(--paper); background: transparent; border: 1px solid var(--line); }
+.qseal-app .secondary-button:hover{ border-color: var(--signal); color: var(--signal); }
+.qseal-app .text-link{ color: var(--paper); display: inline-flex; gap: 10px; align-items: center; font-size: 13px; font-weight: 650; border-bottom: 1px solid var(--line); padding: 12px 0; }
+.qseal-app .text-link:hover{ color: var(--signal); }
+.qseal-app .hero-facts{ display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 62px; padding-top: 25px; border-top: 1px solid var(--line); max-width: 590px; }
+.qseal-app .hero-facts > div{ display: grid; grid-template-columns: 24px 1fr; column-gap: 12px; }
+.qseal-app .hero-facts svg{ color: var(--signal); width: 19px; grid-row: 1 / 3; }
+.qseal-app .hero-facts strong{ font-size: 12px; font-weight: 700; }
+.qseal-app .hero-facts span{ color: var(--paper-dim); font-size: 11px; line-height: 1.5; margin-top: 4px; }
+.qseal-app .vault-visual{ min-height: 530px; position: relative; display: grid; place-items: center; isolation: isolate; }
+.qseal-app .visual-grid{ position: absolute; inset: 0; opacity: .25; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 44px 44px; mask-image: radial-gradient(circle, var(--ink) 15%, transparent 72%); z-index: -2; }
+.qseal-app .orbit{ position: absolute; border: 1px solid var(--line); border-radius: 50%; transform: rotate(-24deg); }
+.qseal-app .orbit::before, .qseal-app .orbit::after{ content: ''; position: absolute; width: 7px; height: 7px; border: 1px solid var(--signal); background: var(--ink); transform: rotate(24deg); }
+.qseal-app .orbit::before{ top: 14%; left: 13%; }
+.qseal-app .orbit::after{ right: 7%; bottom: 22%; background: var(--signal); }
+.qseal-app .orbit-one{ width: 85%; aspect-ratio: 1; }
+.qseal-app .orbit-two{ width: 62%; aspect-ratio: 1; transform: rotate(38deg); border-style: dashed; }
+.qseal-app .seal-core{ width: 250px; aspect-ratio: 1; background: var(--panel); border: 1px solid color-mix(in srgb, var(--signal) 40%, var(--line)); clip-path: polygon(50% 0, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%); display: flex; align-items: center; justify-content: center; flex-direction: column; color: var(--signal); gap: 14px; filter: drop-shadow(0 24px 45px #0008); }
+.qseal-app .seal-core > span{ font: 10px var(--font-mono); letter-spacing: 0; color: var(--paper); }
+.qseal-app .seal-core > small{ font: 9px var(--font-mono); color: var(--paper-dim); }
+.qseal-app .visual-index{ position: absolute; top: 5%; right: 0; color: var(--paper-dim); font: 10px/1.8 var(--font-mono); letter-spacing: 0; text-align: right; }
+.qseal-app .visual-caption{ position: absolute; bottom: 0; left: 0; right: 0; margin: auto; max-width: 360px; background: var(--panel-raised); border: 1px solid var(--line); padding: 18px; display: flex; align-items: center; gap: 14px; }
+.qseal-app .visual-caption svg{ color: var(--signal); flex: 0 0 auto; }
+.qseal-app .visual-caption strong, .qseal-app .visual-caption span{ display: block; }
+.qseal-app .visual-caption strong{ font-size: 11px; }
+.qseal-app .visual-caption span{ color: var(--paper-dim); font-size: 10px; line-height: 1.5; margin-top: 4px; }
+.qseal-app .scroll-cue{ position: absolute; bottom: 24px; left: clamp(24px, 7vw, 110px); display: flex; align-items: center; gap: 10px; color: var(--paper-dim); font: 9px var(--font-mono); letter-spacing: 0; }
+.qseal-app .how-section, .qseal-app .security-section{ color: var(--ink); background: var(--paper); padding: 110px clamp(24px, 7vw, 110px); }
+.qseal-app .section-heading{ max-width: 800px; }
+.qseal-app .section-heading .eyebrow{ color: #526047; }
+.qseal-app .section-heading h2{ font-size: 52px; line-height: 1.08; letter-spacing: 0; font-weight: 560; margin: 0; }
+.qseal-app .section-heading > p:last-child{ max-width: 660px; font-size: 15px; line-height: 1.85; color: #5c655e; margin: 26px 0 0; }
+.qseal-app .steps{ display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 72px; border-top: 1px solid #cbd1c7; }
+.qseal-app .steps article{ position: relative; padding: 30px 34px 10px 0; min-height: 250px; }
+.qseal-app .steps article + article{ padding-left: 34px; border-left: 1px solid #cbd1c7; }
+.qseal-app .steps article > span{ color: #737d74; font: 10px var(--font-mono); }
+.qseal-app .step-icon{ width: 46px; height: 46px; display: grid; place-items: center; background: #dde3d7; color: #4d5c42; margin: 28px 0 22px; }
+.qseal-app .step-icon svg{ width: 20px; }
+.qseal-app .steps h3{ font-size: 18px; margin: 0 0 12px; }
+.qseal-app .steps p{ color: #687169; font-size: 13px; line-height: 1.75; max-width: 300px; }
+.qseal-app .vault-section{ padding: 110px clamp(24px, 7vw, 110px); background: var(--ink-soft); }
+.qseal-app .section-heading.light .eyebrow{ color: var(--signal); }
+.qseal-app .section-heading.light > p:last-child{ color: var(--paper-dim); }
+.qseal-app .workspace{ max-width: 1080px; margin: 60px auto 0; border: 1px solid var(--line); background: var(--panel); min-height: 400px; }
+.qseal-app .workspace-top{ min-height: 68px; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.qseal-app .segmented{ display: flex; gap: 4px; }
+.qseal-app .segmented button, .qseal-app .reset-button{ color: var(--paper-dim); background: transparent; border: 0; padding: 10px 14px; font-size: 12px; }
+.qseal-app .segmented button.active{ color: var(--ink); background: var(--signal); }
+.qseal-app .reset-button{ display: flex; align-items: center; gap: 7px; }
+.qseal-app .reset-button:hover{ color: var(--signal); }
+.qseal-app .empty-workspace{ min-height: 340px; padding: 60px 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.qseal-app .empty-symbol{ width: 64px; height: 64px; display: grid; place-items: center; color: var(--signal); border: 1px solid var(--line); transform: rotate(45deg); margin-bottom: 24px; }
+.qseal-app .empty-symbol svg{ transform: rotate(-45deg); }
+.qseal-app .empty-workspace h3{ margin: 0; font-size: 24px; }
+.qseal-app .empty-workspace p{ color: var(--paper-dim); max-width: 480px; line-height: 1.7; font-size: 13px; margin: 14px 0 26px; }
+.qseal-app .restore-panel{ max-width: 760px; margin: auto; padding: 46px 28px; }
+.qseal-app .restore-panel .primary-button{ margin-top: 22px; }
+.qseal-app label{ color: var(--paper-dim); font-size: 11px; font-weight: 650; display: flex; flex-direction: column; gap: 9px; }
+.qseal-app input, .qseal-app textarea, .qseal-app select{ width: 100%; color: var(--paper); background: var(--ink-soft); border: 1px solid var(--line); border-radius: 0; padding: 13px 14px; font: 12px var(--font-mono); }
+.qseal-app textarea{ resize: vertical; line-height: 1.8; }
+.qseal-app input::placeholder, .qseal-app textarea::placeholder{ color: #657068; }
+.qseal-app input:focus, .qseal-app textarea:focus, .qseal-app select:focus{ border-color: var(--signal-dark); }
+.qseal-app .identity-panel{ padding: 0 30px 34px; }
+.qseal-app .key-row{ min-height: 64px; margin: 0 -30px; padding: 14px 30px; display: flex; align-items: center; gap: 18px; border-bottom: 1px solid var(--line); }
+.qseal-app .key-row > span:first-child{ color: var(--paper-dim); font: 9px var(--font-mono); letter-spacing: 0; }
+.qseal-app .key-row code{ color: var(--signal); font: 12px var(--font-mono); }
+.qseal-app .local-badge{ margin-left: auto; color: var(--paper-dim); font-size: 10px; }
+.qseal-app .backup-panel{ max-width: 850px; margin: 32px auto 0; }
+.qseal-app .backup-heading{ display: flex; justify-content: space-between; gap: 24px; align-items: flex-start; }
+.qseal-app .backup-heading h3{ font-size: 19px; margin: 0; }
+.qseal-app .backup-heading p{ color: var(--error); font-size: 11px; line-height: 1.6; max-width: 580px; }
+.qseal-app .mnemonic-grid{ display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); margin: 24px 0; }
+.qseal-app .mnemonic-grid > div{ display: flex; gap: 10px; align-items: center; padding: 13px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.qseal-app .mnemonic-grid span{ color: #6d786f; font: 9px var(--font-mono); }
+.qseal-app .mnemonic-grid strong{ font: 12px var(--font-mono); font-weight: 400; }
+.qseal-app .mnemonic-grid.concealed strong{ letter-spacing: 0; color: var(--paper-dim); }
+.qseal-app .backup-actions{ display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: end; }
+.qseal-app .backup-message{ color: var(--signal); font-size: 11px; }
+.qseal-app .confirmation{ flex-direction: row; align-items: center; margin: 25px 0 18px; cursor: pointer; }
+.qseal-app .confirmation input{ appearance: none; width: 17px; height: 17px; padding: 0; flex: 0 0 auto; }
+.qseal-app .confirmation input:checked{ background: var(--signal); border-color: var(--signal); box-shadow: inset 0 0 0 4px var(--panel); }
+.qseal-app .authorization-panel{ padding-top: 30px; }
+.qseal-app .chain-toolbar{ display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+.qseal-app .chain-toolbar .secondary-button{ min-height: 40px; padding: 0 14px; font-size: 11px; }
+.qseal-app .chain-toolbar button:disabled{ opacity: .35; cursor: not-allowed; }
+.qseal-app .vault-balance{ margin-left: auto; color: var(--paper-dim); font-size: 10px; }
+.qseal-app .vault-balance strong{ color: var(--signal); font: 12px var(--font-mono); margin-left: 10px; }
+.qseal-app .chain-notice{ color: var(--paper-dim); font-size: 11px; line-height: 1.6; }
+.qseal-app .asset-holdings{ color: var(--signal); font: 11px/1.6 var(--font-mono); }
+.qseal-app .transaction-link{ color: var(--signal); font: 11px var(--font-mono); display: inline-flex; align-items: center; gap: 8px; margin: 0 0 22px; }
+.qseal-app .form-grid{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.qseal-app .wide-field{ grid-column: 1 / -1; }
+.qseal-app .sign-button{ margin-top: 24px; min-width: 200px; }
+.qseal-app .error-message{ color: var(--error); font-size: 12px; }
+.qseal-app .signature-result{ border: 1px solid var(--signal-dark); background: color-mix(in srgb, var(--signal) 4%, var(--ink-soft)); margin-top: 28px; padding: 22px; }
+.qseal-app .verified-line{ display: flex; align-items: center; gap: 10px; font-size: 13px; }
+.qseal-app .verified-icon, .qseal-app .invalid-icon{ width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; }
+.qseal-app .verified-icon{ background: var(--signal); color: var(--ink); }
+.qseal-app .invalid-icon{ background: var(--error); color: var(--ink); }
+.qseal-app .signature-result dl{ margin: 22px 0; }
+.qseal-app .signature-result dl > div{ display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 20px; padding: 11px 0; border-top: 1px solid var(--line); }
+.qseal-app .signature-actions{ display: flex; flex-wrap: wrap; gap: 10px; }
+.qseal-app .signature-actions .primary-button:disabled{ opacity: .35; }
+.qseal-app .signature-result dt{ color: var(--paper-dim); font: 9px var(--font-mono); letter-spacing: 0; }
+.qseal-app .signature-result dd{ margin: 0; font: 11px/1.6 var(--font-mono); overflow-wrap: anywhere; }
+.qseal-app .security-section{ background: #e3e8dd; }
+.qseal-app .security-grid{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: #c7cec2; border: 1px solid #c7cec2; margin-top: 60px; }
+.qseal-app .security-grid article{ background: var(--paper); padding: 34px; }
+.qseal-app .security-grid svg{ color: #526047; width: 22px; }
+.qseal-app .security-grid h3{ font: 11px var(--font-mono); letter-spacing: 0; margin: 24px 0 14px; }
+.qseal-app .security-grid p{ color: #687169; font-size: 12px; line-height: 1.8; margin: 0; }
+.qseal-app footer{ padding: 32px clamp(24px, 4.5vw, 72px); border-top: 1px solid var(--line); display: flex; align-items: center; gap: 28px; }
+.qseal-app footer p{ color: var(--paper-dim); font-size: 11px; }
+.qseal-app footer > span{ margin-left: auto; color: var(--paper-dim); font: 9px var(--font-mono); }
+@media (max-width: 1000px){.qseal-app .site-header nav{ display: none; }
+.qseal-app .hero{ grid-template-columns: 1fr; padding-top: 74px; }
+.qseal-app .hero-copy{ max-width: 760px; }
+.qseal-app .vault-visual{ min-height: 460px; max-width: 580px; width: 100%; margin: auto; }
+.qseal-app .scroll-cue{ display: none; }
+
+}
+@media (max-width: 700px){.qseal-app .site-header{ height: 72px; padding: 0 18px; }
+.qseal-app .brand > small, .qseal-app .testnet-dot{ display: none; }
+.qseal-app .brand > span{ font-size: 22px; }
+.qseal-app .brand svg{ width: 34px; }
+.qseal-app .hero{ min-height: auto; padding: 64px 22px 70px; gap: 60px; }
+.qseal-app .hero h1{ font-size: 48px; }
+.qseal-app .hero-body{ font-size: 14px; }
+.qseal-app .hero-buttons{ align-items: flex-start; flex-direction: column; gap: 14px; }
+.qseal-app .hero-facts{ grid-template-columns: 1fr; margin-top: 44px; }
+.qseal-app .vault-visual{ min-height: 380px; }
+.qseal-app .seal-core{ width: 205px; }
+.qseal-app .visual-caption{ max-width: 310px; }
+.qseal-app .how-section, .qseal-app .security-section, .qseal-app .vault-section{ padding: 78px 22px; }
+.qseal-app .section-heading h2{ font-size: 38px; }
+.qseal-app .steps, .qseal-app .security-grid{ grid-template-columns: 1fr; }
+.qseal-app .steps article, .qseal-app .steps article + article{ border-left: 0; border-bottom: 1px solid #cbd1c7; padding: 28px 0; min-height: 0; }
+.qseal-app .step-icon{ margin: 20px 0 16px; }
+.qseal-app .workspace{ margin-top: 40px; }
+.qseal-app .identity-panel{ padding: 0 18px 24px; }
+.qseal-app .key-row{ margin: 0 -18px; padding: 16px 18px; flex-wrap: wrap; gap: 10px; }
+.qseal-app .local-badge{ margin-left: 0; width: 100%; }
+.qseal-app .mnemonic-grid{ grid-template-columns: repeat(2, 1fr); }
+.qseal-app .backup-heading{ flex-direction: column; }
+.qseal-app .backup-actions, .qseal-app .form-grid{ grid-template-columns: 1fr; }
+.qseal-app .wide-field{ grid-column: auto; }
+.qseal-app .signature-result dl > div{ grid-template-columns: 1fr; gap: 7px; }
+.qseal-app footer{ flex-wrap: wrap; }
+.qseal-app footer > span{ margin-left: 0; width: 100%; }
+
+}
+@media (prefers-reduced-motion: reduce){.qseal-app{ scroll-behavior: auto; }
+.qseal-app *, .qseal-app *::before, .qseal-app *::after{ animation-duration: .01ms !important; transition-duration: .01ms !important; }
+
+}
+
+
+.qseal-app .hero::before { display: none; }
+.qseal-app { --background: var(--ink); --foreground: var(--paper); --primary: var(--signal); --primary-foreground: var(--ink); --ring: var(--signal); --accent: var(--panel-raised); --accent-foreground: var(--paper); --muted-foreground: var(--paper-dim); --font-sans: "DM Sans", "Noto Sans SC", sans-serif; }
+.qseal-app h1, .qseal-app h2 { font-family: var(--font-sans); }
+.qseal-app .hero { min-height: 690px; }
+.qseal-app .hero h1::before { content: "QSEAL"; display: block; font: 14px var(--font-mono); color: var(--signal); margin-bottom: 28px; }
+.qseal-app button { border-radius: 4px; height: auto; white-space: normal; }
+.qseal-app section { scroll-margin-top: 24px; }
+@media(max-width:700px) { .qseal-app .hero { min-height: auto; } .qseal-app .key-row code { overflow-wrap: anywhere; } }

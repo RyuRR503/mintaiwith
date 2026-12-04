@@ -34,3 +34,5 @@
 - Keep requested preview fixtures in edition-demo and presentation components only, labeled as demo; never feed fixtures into chain readers, deployment state or executable wallet commands.
 - Market preview filters sells by the four rarity tiers before taking the cheapest 20; show the same top 20 universal bids in each tier because the selected contract stores no bid rarity restriction, and never invent one in fixtures.
 - Vault ledger metrics distinguish totalTaxRevenue, totalDividendForwarded, totalFloorForwarded, totalFloorBurned, totalDividendPaid, dividendLiability and both remaining dividend streams; token burns combine launch burn, totalMintBurned and totalForfeitBurned rather than implying one aggregate getter.
+
+- Mount QSEAL only at /qseal with a client-only lazy boundary and scoped styles; browser cryptography and independent product tokens must not affect ANTAGENT SSR, navigation or deployment.
