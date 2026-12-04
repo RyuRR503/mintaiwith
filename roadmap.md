@@ -1,3 +1,9 @@
+## Completed: QSEAL independent post-quantum vault
+- [x] Build an independent QSEAL web app with bilingual create, restore, asset, transfer and security screens.
+- [x] Implement SLH-DSA vault contracts and browser signing with public test vectors.
+- [x] Test contract invariants and end-to-end signing; measure gas and document audit limits.
+- [x] Package the standalone source without changing ANTAGENT pages, contracts or deployment.
+
 # Standalone FAGENT
 - [x] 全站补充明确标注的本地演示数据，展示铸造进度、卡牌市场、金库、阶梯认购与对决状态，不开放真实交易；十页、筛选和详情交互、手机显示验证通过。
 - [x] 以 ANTAGENT-flattened-2.zip 同步付费卡、团队卡、团队代币及开池销毁数量，保留未部署状态和现有环形图。
