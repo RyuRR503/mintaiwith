@@ -15,6 +15,7 @@ import { Route as DuelRouteImport } from './routes/duel'
 import { Route as LadderRouteImport } from './routes/ladder'
 import { Route as MarketRouteImport } from './routes/market'
 import { Route as MintingRouteImport } from './routes/minting'
+import { Route as QsealRouteImport } from './routes/qseal'
 import { Route as RarityRouteImport } from './routes/rarity'
 import { Route as RulesRouteImport } from './routes/rules'
 import { Route as TokenomicsRouteImport } from './routes/tokenomics'
@@ -51,6 +52,11 @@ const MintingRoute = MintingRouteImport.update({
   path: '/minting',
   getParentRoute: () => rootRouteImport,
 } as any)
+const QsealRoute = QsealRouteImport.update({
+  id: '/qseal',
+  path: '/qseal',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const RarityRoute = RarityRouteImport.update({
   id: '/rarity',
   path: '/rarity',
@@ -84,6 +90,7 @@ export interface FileRoutesByFullPath {
   '/ladder': typeof LadderRoute
   '/market': typeof MarketRoute
   '/minting': typeof MintingRoute
+  '/qseal': typeof QsealRoute
   '/rarity': typeof RarityRoute
   '/rules': typeof RulesRoute
   '/tokenomics': typeof TokenomicsRoute
@@ -97,6 +104,7 @@ export interface FileRoutesByTo {
   '/ladder': typeof LadderRoute
   '/market': typeof MarketRoute
   '/minting': typeof MintingRoute
+  '/qseal': typeof QsealRoute
   '/rarity': typeof RarityRoute
   '/rules': typeof RulesRoute
   '/tokenomics': typeof TokenomicsRoute
@@ -111,6 +119,7 @@ export interface FileRoutesById {
   '/ladder': typeof LadderRoute
   '/market': typeof MarketRoute
   '/minting': typeof MintingRoute
+  '/qseal': typeof QsealRoute
   '/rarity': typeof RarityRoute
   '/rules': typeof RulesRoute
   '/tokenomics': typeof TokenomicsRoute
@@ -126,6 +135,7 @@ export interface FileRouteTypes {
     | '/ladder'
     | '/market'
     | '/minting'
+    | '/qseal'
     | '/rarity'
     | '/rules'
     | '/tokenomics'
@@ -139,6 +149,7 @@ export interface FileRouteTypes {
     | '/ladder'
     | '/market'
     | '/minting'
+    | '/qseal'
     | '/rarity'
     | '/rules'
     | '/tokenomics'
@@ -152,6 +163,7 @@ export interface FileRouteTypes {
     | '/ladder'
     | '/market'
     | '/minting'
+    | '/qseal'
     | '/rarity'
     | '/rules'
     | '/tokenomics'
@@ -166,6 +178,7 @@ export interface RootRouteChildren {
   LadderRoute: typeof LadderRoute
   MarketRoute: typeof MarketRoute
   MintingRoute: typeof MintingRoute
+  QsealRoute: typeof QsealRoute
   RarityRoute: typeof RarityRoute
   RulesRoute: typeof RulesRoute
   TokenomicsRoute: typeof TokenomicsRoute
@@ -217,6 +230,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MintingRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/qseal': {
+      id: '/qseal'
+      path: '/qseal'
+      fullPath: '/qseal'
+      preLoaderRoute: typeof QsealRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/rarity': {
       id: '/rarity'
       path: '/rarity'
@@ -262,6 +282,7 @@ const rootRouteChildren: RootRouteChildren = {
   LadderRoute: LadderRoute,
   MarketRoute: MarketRoute,
   MintingRoute: MintingRoute,
+  QsealRoute: QsealRoute,
   RarityRoute: RarityRoute,
   RulesRoute: RulesRoute,
   TokenomicsRoute: TokenomicsRoute,
